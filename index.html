@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sticky Navbar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Top Header (Hidden initially) -->
+    <div class="top-header" id="topHeader">
+      <p>🔥 Special Offer: Free Delivery Today!</p>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar " id="navbar">
+      <div class="navbar-container">
+        <div class="logo"><img src="./Assets/Images/logo.png" alt="" /></div>
+        <div class="nav-tabs">
+          <nav class="nav-links">
+            <a href="#">About Us</a>
+            <a href="#" class="nav-item">Products <span class="caret"></span></a>
+          </nav>
+          <button class="btn">Contact</button>
+        </div>
+      </div>
+    </header>
+<!-- Hero Section with carousel buttons and texts -->
+    <section class="hero pt-5 pd-80">
+      <div class="sub-nav">
+        <nav>
+          <a href="#"class="light-text">Products ></a>
+          <a href="#" style="color:black">Two For One Twister</a>
+        </nav>
+      </div>
+      <div class="hero-sub">
+        <div class="carousel">
+          <div class="main-image">
+            <img id="mainImg" src="./Assets/Images/img1.jpg" alt="product" />
+            <div class="zoom-lens"></div>
+          </div>
+          <button class="arrow left">&#10094;</button>
+          <button class="arrow right">&#10095;</button>
+          <div class="thumbnails">
+            <img src="./Assets/Images/img1.jpg" class="thumb active" />
+            <img src="./Assets/Images/img2.jpg" class="thumb" />
+            <img src="./Assets/Images/img3.jpg" class="thumb" />
+            <img src="./Assets/Images/img4.jpg" class="thumb" />
+          </div>
+        </div>
+        <div class="sub-main">
+          <div class="btn-list">
+            <ul>
+              <li><a href="" class="btn-style">✔ BIS CERTIFIED</a></li>
+              <li><a href="" class="btn-style">✔ ISO CERTIFIED</a></li>
+              <li><a href="" class="btn-style">✔ CE CERTIFIED</a></li>
+            </ul>
+          </div>
+          <h1>Premium HDPE pipes & Coils for Modern Infrastructure</h1>
+          <div class="listing">
+            <ul type="desc">
+              <li>Lorem ipsum dolor sit amet consectetur.</li>
+              <li>Lorem ipsum dolor sit amet.</li>
+              <li>Lorem, ipsum dolor.</li>
+              <li>Lorem ipsum dolor sit amet.</li>
+              <li>Lorem, ipsum dolor.</li>
+            </ul>
+          </div>
+          <div class="border-box">
+            <p class="light-text">Price Range</p>
+            <p class="bold-strong">₹4,80,000 - 7,90,000</p>
+            <ul>
+              <li>Shipping: 6-12 days</li>
+              <li>Returns: If returned within 7 days</li>
+            </ul>
+          </div>
+          <div class="hero-btns">
+            <button class="btn">Get Custom Qoute</button>
+            <button class="secondary-btn">View Technical Spaces ></button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <p class="light-text">Trusted by hundreds of companies Globally</p>
+        <div class="logos">
+          <img src="./Assets/Images/img10.png"/>
+          <img src="./Assets/Images/img10.png"/>
+          <img src="./Assets/Images/img10.png"/>
+          <img src="./Assets/Images/img10.png"/>
+          <img src="./Assets/Images/img10.png"/>
+          <img src="./Assets/Images/img10.png"/>
+        </div>
+      </div>
+    </section>
+
+<!-- speciafication section -->
+<section class="tech-spec pd-80">
+    <h2>Technical Specifications at a Glance</h2>
+    <p class="subtitle">Comprehensive performance data demonstrating our commitment to quality and engineering excellence.</p>
+    <div class="spec-card">
+      <table>
+        <thead>
+          <tr>
+            <th>PARAMETER</th>
+            <th>SPECIFICATION</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Pipe Diameter Range</td>
+            <td>20mm to 1600mm (3/4" to 63")</td>
+          </tr>
+          <tr>
+            <td>Pressure Ratings</td>
+            <td>PN 2.5, PN 4, PN 6, PN 8, PN 10, PN 12.5, PN 16</td>
+          </tr>
+          <tr>
+            <td>Standard Dimension Ratio</td>
+            <td>SDR 33, SDR 26, SDR 21, SDR 17, SDR 13.6, SDR 11</td>
+          </tr>
+          <tr>
+            <td>Operating Temperature</td>
+            <td>-40°C to +60°C (-40°F to +140°F)</td>
+          </tr>
+          <tr>
+            <td>Service Life</td>
+            <td>50+ Years (at 20°C, PN 10)</td>
+          </tr>
+          <tr>
+            <td>Material Density</td>
+            <td>0.95 - 0.96 g/cm³</td>
+          </tr>
+          <tr>
+            <td>Certification Standards</td>
+            <td>IS 4984, ISO 4427, ASTM D3035</td>
+          </tr>
+          <tr>
+            <td>Joint Type</td>
+            <td>Butt Fusion, Electrofusion, Mechanical</td>
+          </tr>
+          <tr>
+            <td>Coil Lengths</td>
+            <td>Up to 500m (for smaller diameters)</td>
+          </tr>
+          <tr>
+            <td>Country of Origin</td>
+            <td>🇮🇳 India</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cta">
+      <button id="openModal" class="download-btn">Download Full Technical Datasheet</button>
+    </div>
+
+    <div class="modal" id="modal">
+
+  <div class="modal-overlay"></div>
+
+  <div class="modal-content">
+
+    <button class="close-btn" id="closeModal">✕</button>
+
+    <h3>Let us email the entire catalogue to you</h3>
+
+    <form>
+      <label>Your Email *</label>
+      <input type="email" placeholder="example@gmail.com" required>
+
+      <label>Your Contact (Optional)</label>
+      <input type="text" placeholder="+91-0000000000">
+
+      <button type="submit" class="submit-btn">
+        Download Brochure
+      </button>
+    </form>
+
+  </div>
+
+</div>
+</section>
+
+
+<section class="features pd-80">
+    <div class="features-header">
+      <h2>Built to Last. Engineered to Perform.</h2>
+      <p>
+        From bulk bags to technical threads, Meera delivers precision solutions for every stage of your packaging process.
+      </p>
+    </div>
+    <div class="features-grid">
+      <div class="card">
+        <div class="icon">🧪</div>
+        <h3>Superior Chemical Resistance</h3>
+        <p>HDPE pipes resist a wide range of chemicals, acids, and alkalis ensuring durability.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧵</div>
+        <h3>Exceptional Flexibility & Durability</h3>
+        <p>Ensures long-lasting performance in aggressive environments.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔗</div>
+        <h3>Leak-Proof Fusion Welding</h3>
+        <p>Strong and reliable joints prevent leakage.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💰</div>
+        <h3>Cost-Effective Long-Term Solution</h3>
+        <p>Reduces maintenance and replacement costs.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>Environmentally Sustainable</h3>
+        <p>Eco-friendly material with long lifecycle.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✅</div>
+        <h3>Certified Quality Assurance</h3>
+        <p>Meets international standards for safety and performance.</p>
+      </div>
+</div>
+<div class="button-class "> <button class="btn " id="openCallback">Request a Quote</button></div>
+  </div>
+
+<!-- MODAL -->
+<div class="callback-modal" id="callbackModal">
+
+  <div class="overlay"></div>
+
+  <div class="modal-box">
+
+    <div class="modal-header">
+      <h3>Request a call back</h3>
+      <button class="close" id="closeCallback">✕</button>
+    </div>
+
+    <form class="callback-form">
+
+      <input type="text" placeholder="Full Name" required>
+      <input type="text" placeholder="Company Name">
+      <input type="email" placeholder="Email Address" required>
+
+      <div class="phone-group">
+        <span>+91</span>
+        <input type="text" placeholder="7003026616">
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Submit Form
+      </button>
+
+    </form>
+
+  </div>
+</div>
+</section>
+<hr>
+
+
+<section class="faq-section pd-80">
+
+  <h2 class="faq-title">
+    <span>Frequently</span> Asked Questions
+  </h2>
+
+  <div class="faq-list">
+
+    <!-- ITEM -->
+    <div class="faq-item active">
+      <button class="faq-question">
+        What is the purpose of a laser cutter for sheet metal?
+        <span class="icon">⌃</span>
+      </button>
+      <div class="faq-answer">
+        It is designed to cut various types of sheet metal with precision,
+        allowing for intricate designs and shapes.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What are the benefits of using aluminum tubing?
+        <span class="icon">⌄</span>
+      </button>
+      <div class="faq-answer">
+        Aluminum tubing is lightweight, corrosion-resistant, and durable.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        How is aluminum tubing produced?
+        <span class="icon">⌄</span>
+      </button>
+      <div class="faq-answer">
+        It is manufactured using extrusion and welding processes.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What are common applications?
+        <span class="icon">⌄</span>
+      </button>
+      <div class="faq-answer">
+        Used in construction, automotive, and industrial systems.
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CTA BOX -->
+  <div class="faq-cta">
+    <div class="col-1">
+      <h3>Want us to email the entire catalogue?</h3>
+      <p class="light-text">Enter your email and an expert will share the catalogue with you.</p>
+    </div>
+
+    <div class="cta-form col-2">
+      <input type="email" placeholder="Email Address">
+      <button class="btn"> Request Catalogue</button>
+    </div>
+  </div>
+
+</section>
+<hr>
+
+<section class="applications">
+  <div class="app-header">
+    <div>
+      <h2>Versatile Applications Across Industries</h2>
+      <p>
+        From technical textiles to packaging materials, our precision-engineered
+        machinery delivers superior performance across diverse applications.
+      </p>
+    </div>
+    <div class="nav-buttons">
+      <button class="app-prev">←</button>
+      <button class="app-next">→</button>
+    </div>
+  </div>
+
+  <!-- CAROUSEL -->
+  <div class="app-carousel">
+    <div class="app-track">
+      <div class="app-card">
+        <img src="assets/images/img1.jpg" alt="">
+        <div class="overlay">
+          <h3>Fishnet Manufacturing</h3>
+          <p>High-performance twisting solutions for packaging yarn.</p>
+        </div>
+      </div>
+
+      <div class="app-card">
+        <img src="assets/images/img2.jpg" alt="">
+        <div class="overlay">
+          <h3>Fishnet Manufacturing</h3>
+          <p>High-performance twisting solutions for packaging yarn.</p>
+        </div>
+      </div>
+
+      <div class="app-card">
+        <img src="assets/images/img3.jpg" alt="">
+        <div class="overlay">
+          <h3>Fishnet Manufacturing</h3>
+          <p>High-performance twisting solutions for packaging yarn.</p>
+        </div>
+      </div>
+
+      <div class="app-card">
+        <img src="assets/images/img4.jpg" alt="">
+        <div class="overlay">
+          <h3>Fishnet Manufacturing</h3>
+          <p>High-performance twisting solutions for packaging yarn.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<hr>
+
+<section class="process-section">
+  <h2 class="section-title">Advanced HDPE Pipe Manufacturing Process</h2>
+  <p class="section-subtitle">
+    Our state-of-the-art extrusion technology ensures consistent quality,
+    optimal material properties, and dimensional accuracy.
+  </p>
+  <div class="tabs">
+    <button class="tab active" data-tab="raw">Raw Material</button>
+    <button class="tab" data-tab="extrusion">Extrusion</button>
+    <button class="tab" data-tab="cooling">Cooling</button>
+    <button class="tab" data-tab="sizing">Sizing</button>
+    <button class="tab" data-tab="quality">Quality Control</button>
+    <button class="tab" data-tab="marking">Marking</button>
+    <button class="tab" data-tab="cutting">Cutting</button>
+    <button class="tab" data-tab="packaging">Packaging</button>
+  </div>
+  <div class="process-content">
+    <div class="content-box active" id="raw">
+      <div class="text">
+        <h3>High-Grade Raw Material Selection</h3>
+        <p>
+          Vacuum sizing tanks ensure precise outer diameter while internal
+          pressure maintains perfect roundness and wall thickness uniformity.
+        </p>
+
+        <ul>
+          <li>PE100 grade material</li>
+          <li>Optimal molecular weight distribution</li>
+        </ul>
+      </div>
+
+      <div class="image">
+        <img src="assets/images/img1.jpg" alt="">
+      </div>
+    </div>
+    <div class="content-box" id="extrusion">
+      <div class="text">
+        <h3>Extrusion Process</h3>
+        <p>Molten material is shaped into pipes using precision dies.</p>
+        <ul>
+          <li>High efficiency</li>
+          <li>Uniform thickness</li>
+        </ul>
+      </div>
+      <div class="image">
+        <img src="assets/images/img2.jpg" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+<hr>
+
+<section class="testimonials">
+  <div class="test-header">
+    <h2>Trusted Performance. Proven Results</h2>
+    <p>
+      From innovative Two-For-One Twisters to specialized heat setting machines,
+      we deliver complete solutions for modern textile manufacturing.
+    </p>
+  </div>
+  <div class="test-grid">
+    <div class="test-card">
+      <div class="quote">“</div>
+      <h3>Excellent support for specialized applications.</h3>
+      <p>
+        The durability and performance of Meera's fishnet processing equipment
+        has significantly improved our marine product quality.
+      </p>
+      <div class="user">
+        <div class="avatar"></div>
+        <div>
+          <strong>Carlos Mendoza</strong>
+          <span>Operations Manager</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="test-card">
+      <div class="quote">“</div>
+
+      <h3>Excellent support for specialized applications.</h3>
+      <p>
+        The durability and performance of Meera's fishnet processing equipment
+        has significantly improved our marine product quality.
+      </p>
+
+      <div class="user">
+        <div class="avatar"></div>
+        <div>
+          <strong>Carlos Mendoza</strong>
+          <span>Operations Manager</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="test-card">
+      <div class="quote">“</div>
+
+      <h3>Provides the exact specifications we need!</h3>
+      <p>
+        For our technical textile applications, precision and consistency are
+        crucial. Their machinery meets our exact requirements.
+      </p>
+
+      <div class="user">
+        <div class="avatar"></div>
+        <div>
+          <strong>Rajesh Kumar</strong>
+          <span>Manufacturing Head</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio">
+  <div class="">
+
+    <!-- Header -->
+    <div class="portfolio-header">
+      <h2>Complete Piping Solutions Portfolio</h2>
+      <p>
+        From innovative Two-For-One Twisters to specialized heat setting machines,
+        we deliver complete solutions for modern textile manufacturing.
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="portfolio-grid">
+
+      <!-- Card 1 -->
+      <div class="portfolio-card">
+        <h3>HDPE Fittings & Accessories</h3>
+        <p>
+          Complete range of electrofusion and butt fusion fittings including elbows,
+          tees, reducers, and couplers.
+        </p>
+
+        <img src="./Assets/Images/img1.jpg" alt="product" />
+
+        <button class="btn-outline">Learn More</button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="portfolio-card">
+        <h3>Professional Installation Services</h3>
+        <p>
+          Expert installation and fusion welding services ensuring optimal system performance.
+        </p>
+
+        <img src="./Assets/Images/img2.jpg" alt="product" />
+
+        <button class="btn-outline">Learn More</button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="portfolio-card">
+        <h3>PE-RT Heating Pipes</h3>
+        <p>
+          Ideal for underfloor heating, radiator connections, and hot water applications.
+        </p>
+
+        <img src="./Assets/Images/img3.jpg" alt="product" />
+
+        <button class="btn-outline">Learn More</button>
+      </div>
+
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="portfolio-cta">
+      <div>
+        <h4>Didn’t find what <span>you’re looking for?</span></h4>
+        <p>Talk to our experts for custom solutions and tailored guidance.</p>
+      </div>
+
+      <button class="btn-primary">📞 Talk to an Expert</button>
+    </div>
+
+  </div>
+</section>
+<hr>
+<section class="resources">
+  <div class="">
+
+    <div class="resources-header">
+      <h2>Resources & Downloads</h2>
+      <p>
+        Get all the technical documentation and resources you need to make informed decisions about our HDPE piping solutions.
+      </p>
+    </div>
+
+    <div class="resource-list">
+
+      <div class="resource-item">
+        <span>HDPE Pipe Installation Manual (PDF)</span>
+        <a href="#">Download PDF ⬇</a>
+      </div>
+
+      <div class="resource-item">
+        <span>Maintenance & Inspection Handbook (PDF)</span>
+        <a href="#">Download PDF ⬇</a>
+      </div>
+
+      <div class="resource-item">
+        <span>Engineering Specifications Sheet (PDF)</span>
+        <a href="#">Download PDF ⬇</a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<section class="cta-section">
+  <div class=" cta-wrapper">
+
+    <!-- LEFT CONTENT -->
+    <div class="cta-left">
+      <h2>Ready to Transform Your Textile Manufacturing?</h2>
+      <p>
+        Get a personalized consultation and quote for machinery solutions tailored to your specific production requirements.
+      </p>
+
+      <small>
+        For immediate assistance, feel free to give us a direct call at 
+        <strong>+91-XXX-XXX-XXXX</strong> or email info@meerain.com
+      </small>
+    </div>
+
+    <!-- FORM -->
+    <div class="cta-form">
+      <h4>Contact Us Today</h4>
+
+      <input type="text" placeholder="Full Name" />
+      <input type="text" placeholder="Company Name" />
+      <input type="email" placeholder="Email Address" />
+
+      <div class="phone">
+        <select>
+          <option>+91</option>
+        </select>
+        <input type="text" placeholder="Phone Number" />
+      </div>
+
+      <button>Request Custom Quote</button>
+    </div>
+
+  </div>
+</section>
+<footer class="footer">
+
+  <!-- TOP BOX -->
+  <div class="footer-top container">
+    <div class="footer-brand">
+      <img src="./Assets/Images/logo.png" alt="">
+    </div>
+
+    <div class="footer-tagline">
+      Premium <span>HDPE Pipes & Fittings</span><br>
+      Manufacturer in South India
+    </div>
+  </div>
+
+  <!-- MAIN FOOTER -->
+  <div class="footer-main container">
+
+    <!-- COLUMN -->
+    <div class="footer-col">
+      <h4>About Us</h4>
+      <a href="#">About Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Categories</h4>
+      <a href="#">Packaging Industry Solutions</a>
+      <a href="#">Fishnet Manufacturing</a>
+      <a href="#">PPMF Tapes and Twines</a>
+      <a href="#">FIBC and Woven Sack</a>
+      <a href="#">Carpet and Rugs Industry</a>
+      <a href="#">Technical Textiles</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Products</h4>
+      <a href="#">Two For One Twister</a>
+      <a href="#">TPRS Twister Machine</a>
+      <a href="#">Ring Twisting Machines</a>
+      <a href="#">Covering Machines</a>
+      <a href="#">Heat Setting Equipment</a>
+      <a href="#">Servo Controlled Winders</a>
+    </div>
+
+    <div class="footer-col contact">
+      <h4>Contact</h4>
+      <p>2126, Road No. 2, GIDC Sachin, Surat - 394 230</p>
+      <p>+91-XXX-XXX-XXXX</p>
+      <p>info@meeraind.com</p>
+      <p>support@meeraind.com</p>
+
+      <div class="socials">
+        <img src="./Assets/Images/li.svg" alt="linkedIn" height="30px">
+        <img src="./Assets/Images/twi.svg" alt="Twitter" height="30px">
+        <img src="./Assets/Images/ins.svg" alt="Instagram" height="30px">
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom container">
+    <p>Copyright © 2026 Meera Industries Limited | All Rights Reserved</p>
+
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Sitemap</a>
+    </div>
+  </div>
+
+</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
